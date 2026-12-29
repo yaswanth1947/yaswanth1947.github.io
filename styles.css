@@ -309,3 +309,5 @@ main > .section-band-dark:last-child { background:var(--dark); }
 .vision-figure { background:transparent; padding:0; width:100%; max-width:430px; justify-self:end; }
 .vision-figure img { width:100%; height:auto; max-height:340px; object-fit:contain; }
 @media (max-width:1000px) { .vision-bottom { grid-template-columns:minmax(0,1fr); gap:32px; } .vision-figure { width:100%; max-width:430px; justify-self:start; } }
+
+.honour-video-link { border-bottom:1px solid currentColor; }
